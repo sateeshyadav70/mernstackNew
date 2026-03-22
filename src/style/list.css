@@ -1,0 +1,55 @@
+.task-list{
+  display:grid;
+  text-decoration: none;
+  list-style: none;
+  padding: 0;
+  gap: 10px;
+  margin: 20px;
+  grid-template-columns: 50px 1fr 2fr 200px;
+}
+.list-header{
+  font-weight: bold;
+  padding:10px ;
+  border:1px solid #ccccccee;
+  background-color: #f0f0f0d8;
+  box-shadow: #6fbeabe0 0 2px 4px 2px;
+  text-align: center;
+}
+.list-item{
+  padding:10px;
+  border:4px solid #cccccce0;
+  background-color: #f0f0f0b4;
+  text-align: center;
+}
+.delete-item{
+  width:70px;
+  padding:10px;
+  color:#fff;
+  border:none;
+  border-radius: 6px;
+  background-color: rgb(202, 35, 35);
+  box-shadow: slateblue 0 2px 2px;
+  cursor: pointer;
+  font-size: 16px;
+  text-align: center;
+}
+h1{
+    background: rgba(255, 255, 255, 0.1); 
+  backdrop-filter: blur(10px);
+  color: rgb(66, 55, 55);
+  border-radius: 8px;
+  border: 4px;
+}
+.update-item{
+  width:70px;
+  padding:6px;
+  margin-left: 10px;
+  color:#fff;
+  border:none;
+ border-radius: 6px;
+  background-color: rgb(95, 209, 28);
+  box-shadow: slateblue 0 2px 2px;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+}
